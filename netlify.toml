@@ -1,0 +1,6 @@
+# Digital Muslim is a static, zero-build site (plain HTML/CSS/JS with
+# hash-based routing). There is no build step; Netlify publishes the
+# app folder as-is.
+[build]
+  publish = "projeckbulanan"
+  command = ""
