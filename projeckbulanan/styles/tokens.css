@@ -1,0 +1,109 @@
+/* ==========================================================================
+   DIGITAL MUSLIM V2.0 — Design Tokens
+   Palette: Cream, Sage Green, Soft Green, Warm White, Charcoal, Soft Gold
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette (exact spec) */
+  --cream: #F7F6F2;
+  --sage: #829488;
+  --sage-deep: #687A6E;
+  --sage-tint: #EEF2EE;
+  --soft-green: #B8C5B7;
+  --white: #FFFFFF;
+  --charcoal: #303833;
+  --muted: #777F78;
+  --soft-gold: #C7B994;
+  --soft-gold-tint: #F6F2E8;
+
+  /* Semantic Light Theme */
+  --bg: var(--cream);
+  --surface: var(--white);
+  --surface-alt: #F1F2EC;
+  --surface-elevated: rgba(255, 255, 255, 0.92);
+  --text: var(--charcoal);
+  --text-secondary: var(--muted);
+  --text-inverse: #FFFFFF;
+  --border: rgba(48, 56, 51, 0.08);
+  --border-strong: rgba(130, 148, 136, 0.28);
+  --accent: var(--sage);
+  --accent-soft: var(--soft-green);
+  --accent-bg: var(--sage-tint);
+  --gold: var(--soft-gold);
+  --gold-bg: var(--soft-gold-tint);
+  --danger: #B56E6E;
+  --danger-bg: #F6ECEC;
+  --success: #5F856B;
+  --success-bg: #EBF2ED;
+
+  /* Soft Shadows */
+  --shadow-xs: 0 2px 8px rgba(48, 56, 51, 0.04);
+  --shadow-sm: 0 6px 20px rgba(48, 56, 51, 0.05);
+  --shadow-md: 0 12px 32px rgba(48, 56, 51, 0.07);
+  --shadow-nav: 0 -4px 24px rgba(48, 56, 51, 0.05);
+
+  /* Radii (20px primary cards per spec) */
+  --radius-card: 20px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+  --radius-pill: 999px;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-arabic: 'Amiri', 'Traditional Arabic', 'Scheherazade New', serif;
+  --arabic-scale: 1;
+
+  /* Layout */
+  --app-max-width: 480px;
+  --header-height: 62px;
+  --nav-height: 70px;
+
+  /* Motion */
+  --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-base: 300ms;
+  --dur-slow: 520ms;
+}
+
+/* Dark Theme — serene muted forest-charcoal */
+[data-theme="dark"] {
+  --bg: #171B18;
+  --surface: #202622;
+  --surface-alt: #262E29;
+  --surface-elevated: rgba(32, 38, 34, 0.94);
+  --text: #EDEFE9;
+  --text-secondary: #A3ACA5;
+  --text-inverse: #171B18;
+  --border: rgba(237, 239, 233, 0.08);
+  --border-strong: rgba(184, 197, 183, 0.24);
+  --accent: #95A99B;
+  --sage-deep: #A8BBA9;
+  --accent-soft: #4F6055;
+  --accent-bg: rgba(149, 169, 155, 0.14);
+  --gold: #D3C49E;
+  --gold-bg: rgba(211, 196, 158, 0.14);
+  --danger: #D38E8E;
+  --danger-bg: rgba(211, 142, 142, 0.14);
+  --success: #8EB89B;
+  --success-bg: rgba(142, 184, 155, 0.14);
+  --shadow-xs: 0 2px 8px rgba(0, 0, 0, 0.24);
+  --shadow-sm: 0 6px 20px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.36);
+  --shadow-nav: 0 -4px 24px rgba(0, 0, 0, 0.32);
+}
+
+/* Disable motion when user toggles animations off */
+[data-animations="off"] *,
+[data-animations="off"] *::before,
+[data-animations="off"] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
