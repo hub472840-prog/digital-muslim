@@ -1,0 +1,9 @@
+[build]
+  # The app is a static site (no build step) that lives in this folder.
+  publish = "projeckbulanan"
+
+# Always fetch the latest service worker so app updates reach installed users.
+[[headers]]
+  for = "/service-worker.js"
+  [headers.values]
+    Cache-Control = "no-cache"
